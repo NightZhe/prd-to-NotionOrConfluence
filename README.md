@@ -98,3 +98,7 @@ skill/prd-from-figma/
   examples/                  虛構的範例頁
   scripts/                   截圖標記、格式檢查、Figma 抽字與讀畫面、上稿腳本
 ```
+
+## 授權
+
+[MIT](LICENSE)
