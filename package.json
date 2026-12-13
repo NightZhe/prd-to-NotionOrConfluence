@@ -1,0 +1,29 @@
+{
+  "name": "prd-to-notion-or-confluence",
+  "version": "0.1.0",
+  "description": "Claude Code skill：把 Figma 設計稿與 SPEC 整理成「左圖右說明」格式的 PRD 草稿，可再上稿到 Notion 或 Confluence。",
+  "bin": {
+    "prd-to-notion-or-confluence": "bin/install.js"
+  },
+  "files": [
+    "bin",
+    "skill",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NightZhe/prd-to-NotionOrConfluence.git"
+  },
+  "homepage": "https://github.com/NightZhe/prd-to-NotionOrConfluence#readme",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "prd",
+    "figma",
+    "notion",
+    "confluence"
+  ]
+}
